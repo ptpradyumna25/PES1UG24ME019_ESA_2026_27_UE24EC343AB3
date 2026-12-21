@@ -1,0 +1,26 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Compiled C++ kernels
+*.so
+*.o
+
+# Output written by code/rebuild_displays.py
+displays/
+
+# Secrets and local auth files
+.env
+*.env
+credentials*.json
+token*.json
+
+# Documents
+*.pdf
+*.md
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
